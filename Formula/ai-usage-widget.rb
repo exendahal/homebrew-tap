@@ -1,8 +1,7 @@
 class AiUsageWidget < Formula
   desc "Tray widget for Claude and Codex plan usage"
   homepage "https://github.com/exendahal/ai-usage-widget"
-  version "1.3.0"
-  url "https://github.com/exendahal/ai-usage-widget/releases/download/v#{version}/AiUsageWidget-linux-x64-#{version}.tar.gz"
+  url "https://github.com/exendahal/ai-usage-widget/releases/download/v1.3.0/AiUsageWidget-linux-x64-1.3.0.tar.gz"
   sha256 "9fb2388b2195d98de4c5622bfb8f9024d495b52a55a6d856217fa52b9f26c6f6"
 
   depends_on arch: :x86_64
